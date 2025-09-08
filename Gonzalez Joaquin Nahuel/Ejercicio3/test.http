@@ -1,0 +1,34 @@
+### Crear tarea 1
+POST http://localhost:3000/tareas
+Content-Type: application/json
+
+{
+  "nombre": "Hacer la cama",
+  "completada": false
+}
+
+### Crear tarea 2
+POST http://localhost:3000/tareas
+Content-Type: application/json
+
+{
+  "nombre": "Estudiar programación",
+  "completada": true
+}
+
+### Listar todas las tareas
+GET http://localhost:3000/tareas
+
+### Filtrar tareas completadas
+GET http://localhost:3000/tareas?completada=true
+
+### Marcar tarea como completada
+PUT http://localhost:3000/tareas/Hacer%20la%20cama
+Content-Type: application/json
+
+{
+  "completada": true
+}
+
+### Eliminar tarea Estudiar programación
+DELETE http://localhost:3000/tareas/Estudiar%20programación
