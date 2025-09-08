@@ -1,0 +1,34 @@
+### Crear alumno Juan
+POST http://localhost:3000/alumnos
+Content-Type: application/json
+
+{
+  "nombre": "Juan",
+  "notas": [7, 8, 9]
+}
+
+### Crear alumno Ana
+POST http://localhost:3000/alumnos
+Content-Type: application/json
+
+{
+  "nombre": "Ana",
+  "notas": [5, 6, 7]
+}
+
+### Listar todos los alumnos
+GET http://localhost:3000/alumnos
+
+### Obtener notas de Juan
+GET http://localhost:3000/alumnos/Juan
+
+### Modificar notas de Ana
+PUT http://localhost:3000/alumnos/Ana
+Content-Type: application/json
+
+{
+  "notas": [8, 8, 9]
+}
+
+### Eliminar alumno Juan
+DELETE http://localhost:3000/alumnos/Juan
