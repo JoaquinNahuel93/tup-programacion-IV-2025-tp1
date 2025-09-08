@@ -1,0 +1,20 @@
+### Crear un rectángulo
+POST http://localhost:3000/rectangulos
+Content-Type: application/json
+
+{
+  "base": 5,
+  "altura": 10
+}
+
+### Crear un cuadrado
+POST http://localhost:3000/rectangulos
+Content-Type: application/json
+
+{
+  "base": 7,
+  "altura": 7
+}
+
+### Obtener todos los cálculos
+GET http://localhost:3000/rectangulos
